@@ -1,0 +1,10 @@
+import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
+import { Activity, ArrowDownRight, ArrowRight, ArrowUpRight, Bone, Check, ChevronLeft, ChevronRight, Clock3, Dumbbell, HeartPulse, MapPin, MoveUpRight, Phone, Quote, ShieldCheck, Sparkles, Stethoscope } from 'lucide-react';
+import { photo, images, services, approach } from '../../data/site.js';
+import { Reveal } from '../animations/Reveal.jsx';
+import { Button } from '../common/Button.jsx';
+import { SectionHead } from '../common/SectionHeading.jsx';
+function Hero(){return <section className="hero"><div className="container hero-grid"><div className="hero-copy"><Reveal><div className="eyebrow"><span className="eyebrow-line"/>A more human way to heal</div><h1>Restore your movement.<br/><em>Reclaim your life.</em></h1><p className="hero-desc">Personalized physiotherapy and rehabilitation care designed to help you move better, recover stronger, and live pain-free.</p><div className="hero-actions"><Button>Book an appointment</Button><Link to="/#services" className="text-link">Explore our services <ArrowDownRight size={17}/></Link></div><div className="hero-proof"><div className="proof-icon"><HeartPulse size={18}/></div><span>Care that meets you where you are<small>One step, one session, one win at a time.</small></span></div></Reveal></div><Reveal className="hero-visual" delay={.12}><div className="hero-image" style={{backgroundImage:`url(${images.hero})`}}/><div className="hero-shade"/><div className="hero-image-caption"><span>Movement, made possible.</span><span>01 / 03</span></div><div className="float-card"><span className="float-icon"><Activity size={19}/></span><span>Progress is personal.<small>Let’s find your next step.</small></span></div><div className="hero-orbit"/></Reveal></div><div className="container hero-bottom"><span>PHYSIOTHERAPY · REHABILITATION · WELLNESS</span><span>SCROLL TO EXPLORE <ArrowDownRight size={15}/></span></div></section>}
+export { Hero };

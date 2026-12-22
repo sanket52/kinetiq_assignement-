@@ -1,0 +1,7 @@
+/* Motion, depth and pointer driven transforms */
+.tilt-card { perspective: 900px; transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)); transition: transform .24s ease; transform-style: preserve-3d; }
+.floating-element { animation: kinetiq-float 6s ease-in-out infinite; }
+.parallax-section { --parallax-x: 0px; --parallax-y: 0px; }
+.parallax-section > * { transform: translate3d(var(--parallax-x), var(--parallax-y), 0); }
+@keyframes kinetiq-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@media (prefers-reduced-motion: reduce) { .tilt-card,.parallax-section > *, .floating-element { animation: none !important; transition: none !important; transform: none !important; } }
